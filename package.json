@@ -1,0 +1,15 @@
+{
+  "name": "sky-blades",
+  "version": "2.0.0",
+  "description": "Multiplayer floating-island sword arena",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
